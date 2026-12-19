@@ -386,7 +386,7 @@ const row=([d,t,x])=>`<div class="ev"><b>${d.replace("&","&amp;")}</b><div><h3>$
 const today=new Date().toISOString().slice(0,10);
 document.getElementById("evs").innerHTML=events.filter(e=>e[1]>=today).map(([d,,t,x])=>row([d,t,x])).join("");
 document.getElementById("monthly").innerHTML=monthly.map(row).join("");
-const groups=[["Nelson &amp; Sue Martin","1st &amp; 3rd Tuesdays, 6:00 PM"],["Strick &amp; Elizabeth","1st &amp; 3rd Wednesdays, 6:00 PM"],["Craig &amp; Denise Sensenig","1st &amp; 3rd Wednesdays, 6:30 PM"],["Junior &amp; Lisa Zeiset","1st &amp; 3rd Wednesdays, 6:30 PM, at the church"]];
+const groups=[["Nelson &amp; Sue Martin","1st &amp; 3rd Tuesdays, 6:00 PM"],["Strick &amp; Elizabeth","1st &amp; 3rd Wednesdays, 6:00 PM"],["Craig &amp; Denise Sensenig","1st &amp; 3rd Wednesdays, 6:30 PM"],["Junior &amp; Lisa Zeiset","1st &amp; 3rd Tuesdays, 6:30 PM, at the church"]];
 document.getElementById("groups").innerHTML=groups.map(([n,t])=>`<div>${n}<span style="display:block;font:400 14px Inter,sans-serif;color:#555;margin-top:2px">${t}</span></div>`).join("");
 /* Sundays 9:50 AM to 11:45 AM (church time): show the live stream instead of the latest video */
 (function(){
